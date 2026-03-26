@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Furniture Store Website</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <style>
+      *{
+        box-sizing: border-box;
+        padding: 0;
+        margin: 0;
+      }
+
+      hr{
+        margin: 40px 0;
+        border: 3px solid black;
+      }
+      .Hero {
+        height: 500px;
+        background-image: url("img/Blog_Cover_Photo_75fd32f2-3741-4b32-9a14-af4cdbe837ca_2048x2048.webp");
+        position: relative;
+      }
+
+      .Container {
+        width: 700px;
+        height: 350px;
+        background-color: rgb(210, 223, 238);
+        padding-left: 35px;
+        position: absolute;
+        top: 46%;
+        left: 76%;
+        transform: translate(-50%, -50%);
+      }
+      .h-hiding {
+        font-size: 1.2rem;
+        color: #555;
+        font-family: "Courier New", Courier, monospace;
+        margin-top: 30px;
+      }
+      .h-Hero {
+        font-size: 2.5rem;
+        font-weight: bold;
+        width: max-content;
+      }
+      .btn {
+        background-color: rgb(52, 85, 105);
+        color: #fff;
+      }
+      .btn:hover {
+        background-color: rgb(99, 139, 179);
+      }
+
+      .features{
+        margin-top: -50px;
+        background-color: rgb(210, 223, 238);
+      }
+
+
+
+
+      .cards-section{
+        display: flex;
+        justify-content: center;
+        gap: 35px;
+        margin-top: 60px;
+      }
+
+      .card-one{
+        width: 300px;
+        height: 400px;
+        background-color: #fff;
+        border-radius:50px 0 0 0; 
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+        /* position: absolute; */
+        img{
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+      }
+.card-one:hover{
+  transform: translateY(-20px);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+      .card-two{
+        width: 300px;
+        height: 400px;
+        background-color: #fff;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+        img{
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+      }
+.card-two:hover{
+  transform: translateY(-20px);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+      .card-three{
+        width: 300px;
+        height: 400px;
+        background-color: #fff;
+        border-radius:0 0 50px 0; 
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+        img{
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+      }
+      .card-three:hover{
+  transform: translateY(-20px);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+        .Highlight{
+          margin-top: 60px;
+          padding: 50px;
+          border-radius: 15px;
+        }
+        .Highlight img{
+          width: 400px;
+          height: 300px;
+          object-fit: cover;
+          border-radius: 15px;
+        }
+        .Highlight button{
+          background-color: rgb(52, 85, 105);
+          color: #fff;
+        }
+        .Highlight button:hover{
+          background-color: rgb(99, 139, 179);
+        }
+        .product-section{
+          text-align: center;
+          margin-top: 60px;
+        }
+
+
+.product-card{
+        display: flex;
+        justify-content: center;
+        gap: 35px;
+        margin-top: 60px;
+      }
+
+  .card-four{
+    width: 300px;
+    height: 400px;
+    background-color: #fff;;
+    border-radius: 15px;
+  img{
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 15px;
+    }
+  p{
+    margin-top: 10px;
+    font-size: 1.2rem;
+    font-weight: bold;
+  }}
+.card-four:hover{
+  transform: translateY(-20px);
+  transition: transform 0.3s ease;
+  cursor: pointer;}
+
+    .card-five{
+      width: 300px; 
+      height: 400px;
+      border-radius: 15px;
+    img{
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 15px;
+    } p{
+    margin-top: 10px;
+    font-size: 1.2rem;
+    font-weight: bold;
+  }}
+.card-five:hover{
+  transform: translateY(-20px);
+  transition: transform 0.3s ease;
+  cursor: pointer;}
+
+      .card-six{
+        width: 300px;
+        height: 400px;
+        border-radius: 15px;
+        img{
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          border-radius: 15px;
+        } p{
+    margin-top: 10px;
+    font-size: 1.2rem;
+    font-weight: bold;
+  }
+      }
+.card-six:hover{
+  transform: translateY(-20px);
+  transition: transform 0.3s ease;
+  cursor: pointer;}
+
+.body{
+  position: relative;
+}
+.body img{
+  width: 300px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 15px;}
+
+  
+.num1{
+  position: absolute;
+  background-color: black;
+  font-weight: bold;
+  color: white;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  bottom: 120px;
+  left: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.5rem;
+  border: 10px solid white;
+}
+.num1:hover{
+  width: 70px;
+  height: 70px;  
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+  .num2{
+  position: absolute;
+  background-color: black;
+  font-weight: bold;
+  color: white;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  bottom: 120px;
+  left: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.5rem;
+    border: 10px solid white;
+}
+
+.num2:hover{
+  width: 70px;
+  height: 70px;  
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+  .num3{
+  position: absolute;
+  background-color: black;
+  font-weight: bold;
+  color: white;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  bottom: 120px;
+  left: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.5rem;
+    border: 10px solid white;
+}
+  .num3:hover{
+  width: 70px;
+  height: 70px;  
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.pr{
+  width: 450px;
+}
+
+.subm-1{
+  padding: 10px;
+  width: 300px;
+  border: 1px solid #ccc;
+}
+.subm{
+  padding: 10px 20px;
+  margin-left: -16px;
+  height: 46px;
+  background-color: rgb(36, 54, 65);
+  color: #fff;
+  border: none;
+}
+
+footer{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: rgb(52, 85, 105);
+  padding: 50px;
+  color: #fff;
+  margin-top: -40px;
+}
+.footer{
+  width: 900px;
+}
+.footer-img{
+  display: flex;
+  gap: 20px;
+  width: 50px;
+  height: 100px;
+}
+
+
+    </style>
+  </head>
+  <body class="bg-primary bg-opacity-10">
+    <hr class="my-4 border-2 border-dark" />
+    <nav class="navbar navbar-expand-lg navbar-glass">
+      <a class="navbar-brand ps-3" href="#">Furniture Store</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul
+          class="navbar-nav ms-auto d-flex gap-3 fw-bold me-5"
+          style="font-size: 10px"
+        >
+          <li class="nav-item">
+            <a class="nav-link active text-size-sm" aria-current="page" href="#"
+              >Home</a
+            >
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-dark" href="#">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-dark" href="#">Decor</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-dark" href="#">Products</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-dark" href="#">Gallery</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+    <section
+      class="my-4 Hero"
+      style="background-size: cover; background-position: center"
+    >
+      <div class="Container container rounded-3">
+        <div class="row">
+          <div class="col-md-6 d-flex flex-column justify-content-center">
+            <h5 class="h-hiding">New arrival</h5>
+            <h1 class="h-Hero">Discover Our New Collection</h1>
+            <p class="lead mt-3">
+              Discover a wide range of stylish and comfortable furniture for
+              your home.
+            </p>
+            <a href="#" class="btn btn-lg mt-4 rounded-pill">Buy Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features d-grid gap-4 py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 d-flex gap-4 justify-content-center align-items-center">
+            <i class="fa-solid fa-truck h-Hero"></i>
+            <div>
+            <h3>Free Shipping</h3>
+            <p>On all orders over $100</p>
+            </div>
+          </div>
+          <div class="col-md-4 d-flex gap-4 justify-content-center align-items-center">
+            <i class="fa-solid fa-rotate h-Hero"></i>
+            <div>
+            <h3>Support 24/7</h3>
+            <p>Customer service available anytime</p>
+            </div>
+          </div>
+          <div class="col-md-4 d-flex gap-4 justify-content-center align-items-center">
+            <i class="fa-solid fa-shield h-Hero"></i>
+            <div>
+            <h3>100% Authentic</h3>
+            <p>All our furniture is 100% authentic and high-quality</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <hr class="my-4 border-2 border-dark" />
+    <section class="Inspiration ">
+      <h1 class="text-center">Inspiration Collection</h1>
+      <p class="text-center ">Check out our latest designs and collections for your home.</p>
+      <div class="cards-section">
+      <div class="card-one ">
+        <img src="img/images (1).jpg" alt="Product Image"/>
+      </div>
+      <div class="card-two"> <img src="img/images.jpg" alt="Product Image 2"></div>
+      <div class="card-three "><img src="img/single-hanging-swing-for-terraces-outdoor-products-vitrine-furniture-277246.webp" alt="Product Image 3"></div>
+      </div>
+    </section>
+<section class="Highlight d-flex justify-content-center align-items-center gap-5 bg-light bg-opacity-50 py-5">
+<div>
+  <h1>Beautify Your Space</h1>
+  <p>Explore our wide range of furniture and decor to create a beautiful and comfortable living space.</p>
+  <button class="btn btn-lg rounded-pill ">Learn More</button>
+  </div>
+  <img src="img/pexels-photo-10117508.webp" alt="Highlight Image" class="mt-4 rounded-3"/>
+</section>
+
+<hr>
+
+<section class="product-section">
+  <h1>Browse The Range</h1>
+  <h5>Discover our latest furniture collections and styles.</h5>
+
+  <div class="product-card">
+    <div class="card-four ">
+      <img src="img/Transitional-all-white-dining-room-inspiration-by-Decorilla-designer-Peter-C-scaled.jpg" alt="Product Image"/>
+    <p>Dining</p>
+    </div>
+    <div class="card-five">
+      <img src="img/DAj7Yx4myRWrUW6z4VyPBK.jpg" alt="Product Image 2">
+    <p>Living</p>
+  </div>
+    <div class="card-six ">
+      <img src="img/decorate-bedroom-duople-bed-1000x1800.webp" alt="Product Image 3">
+      <p>Bedroom</p>
+    </div>
+      
+  </div>
+</section>
+
+<hr>
+
+<section class="discription">
+  <div class="disc text-center mb-5">
+<h1>How It Works</h1>
+<p>Our furniture store offers a wide range of high-quality furniture for your home. We provide free shipping on all orders over $100 and 24/7 customer support.</p>
+</div>
+<div class="d-flex justify-content-center align-items-center gap-5">
+<div class="body text-center">
+  <img class="w-100%  " src="img/Credit Card.jpg" alt="Credit Card">
+  <div class="num1">1.</div>
+  <h4 class="mt-5">Purchase Securely</h4>
+  <p class="pr">Shop with confidence using our secure payment options and encrypted transactions.</p>
+</div>
+<div class="body text-center">
+  <img src="img/Warehouse.avif" alt="">
+  <div class="num2">2.</div>
+  <h4 class="mt-5">Ships From Warehouse</h4>
+  <p class="pr">Our furniture is shipped directly from our warehouse to your doorstep.</p>
+</div>
+<div class="body text-center">
+  <img src="img/Lamb.jpg" alt="">
+  <div class="num3">3.</div>
+  <h4 class="mt-5">Style your Room</h4>
+  <p class="pr">Transform your space with our curated furniture and decor collections.</p>
+</div>
+</div>
+</section>
+
+<hr>
+
+<section class=" text-center py-5 bg-opacity-50">
+<h1>Join Our Mailing List</h1>
+<P>Sign up to receive inspiration, product updates and special offer from our team.</P>
+<form action="" class="d-flex justify-content-center align-items-center gap-3 mt-4">
+  <input class="subm-1" type="email" id="email" name="email" placeholder="example@gmail.com" required>
+  <button type="submit" class="subm">Subscribe</button>
+</form>
+</section>
+<hr style="background-color: rgba(29, 151, 199, 0.76); height: 2px; border: none; margin: 40px 0; height: 10px;">
+<footer>
+  <div class="footer">
+    <h5>Beauty Care</h5>
+    <p>Welcome to Furniture Store! Find the best deals on furniture products, lighting and home decoration! Choose from our range of cosy living room furniture and comfortable dining room furniture. Start browsing now and you're sure to find something you'll love!</p>
+    <h5>Follow Us!</h5>
+  </div>
+
+  <div>
+    <h4>Instagram Shop</h4>
+  <div class="footer-img">
+    <img src="img/images.jpg" alt="furniture image">
+    <img src="img/images (1).jpg" alt="furniture image 2">
+    <img src="img/Lamb.jpg" alt="furniture image 3">
+    </div>
+  </div>
+  
+</footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ENjdO4Dr2bkBIFxQpeoTz1HIcje39Wm4jDKdf19U8gI4ddQ3GYNS7NTKfAdVQSZe"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
